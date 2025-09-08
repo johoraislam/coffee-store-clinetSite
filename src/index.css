@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&family=Just+Another+Hand&family=Rancho&display=swap');
+
+.custom-hand {
+  font-family:"Just Another Hand", sans-serif;
+}
+@import "tailwindcss";
+@plugin "daisyui";
